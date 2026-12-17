@@ -69,7 +69,7 @@ const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURICompo
         days.map((d) => (
           <div class="day-panel" id={`day-${d.id}`} role="tabpanel" aria-labelledby={`tab-${d.id}`} data-panel={d.id}>
             <h3 class="day-title">
-              {d.label}, {d.date} <span class="meta">{d.gates}</span>
+              {d.label} {d.date} <span class="meta">{d.gates}</span>
             </h3>
             <div class="stage-cols">
               {stages.map((st) => (

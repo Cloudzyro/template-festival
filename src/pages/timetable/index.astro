@@ -48,7 +48,7 @@ const hours = (first: string, last: string) => {
           return (
             <div class="day" id={`grid-${d.id}`} role="tabpanel" aria-labelledby={`ttab-${d.id}`} data-panel={d.id}>
               <h2 class="day-title">
-                {d.label}, {d.date} <span class="meta">{d.gates}</span>
+                {d.label} {d.date} <span class="meta">{d.gates}</span>
               </h2>
               <div class="scroller" tabindex="0" aria-label={`${d.label} timetable`}>
                 <div class="grid" style={`--rows:${rows}`}>
