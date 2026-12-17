@@ -49,7 +49,7 @@ const mailto = `mailto:${festival.contactEmail}`;
         const res = await fetch(endpoint, { method: "POST", body: data, headers: { Accept: "application/json" } });
         if (!res.ok) throw new Error(String(res.status));
         form.reset();
-        status.textContent = "You're on the list. We'll email you when the next lineup is out.";
+        status.textContent = "You're on the list. We'll email you when the next line-up is out.";
       } catch {
         status.textContent = `That didn't go through. Please email ${form.dataset.mailto} instead.`;
       } finally {

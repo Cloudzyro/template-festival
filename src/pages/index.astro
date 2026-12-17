@@ -33,8 +33,8 @@ const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURICompo
         <p class="meta hero-meta">{festival.dates} <span aria-hidden="true">/</span> {festival.place}</p>
         <h1>{festival.tagline}</h1>
         <p class="lede">
-          Twenty-four acts on three stages, a beach with lifeguards, an art trail through the pines and two camping
-          fields. Kettle Lake runs Friday to Sunday, with the campsite open from Thursday night.
+          Twenty-four acts on three stages, lakeside swimming with lifeguards, an art trail through the pines and two
+          camping fields. Eskmere runs Friday to Sunday, with the campsite open from Thursday night.
         </p>
         <div class="actions">
           <a class="btn btn-primary" href="#tickets">Buy tickets</a>
@@ -51,7 +51,7 @@ const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURICompo
     <div class="wrap">
       <div class="lineup-head">
         <div class="section-head">
-          <h2 id="lineup-title">Lineup</h2>
+          <h2 id="lineup-title">Line-up</h2>
           <p>Every act by day and stage. Tap through to the timetable to plan your weekend.</p>
         </div>
         <div class="tabs" role="tablist" aria-label="Festival day" hidden data-tabs>
@@ -59,7 +59,7 @@ const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURICompo
             days.map((d, i) => (
               <button role="tab" aria-selected={i === 0 ? "true" : "false"} aria-controls={`day-${d.id}`} id={`tab-${d.id}`} data-day={d.id}>
                 {d.label}
-                <span class="meta">{d.date.replace("July ", "Jul ")}</span>
+                <span class="meta">{d.date.replace("July", "Jul")}</span>
               </button>
             ))
           }

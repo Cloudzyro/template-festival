@@ -28,7 +28,7 @@ const hours = (first: string, last: string) => {
               days.map((d, i) => (
                 <button role="tab" aria-selected={i === 0 ? "true" : "false"} aria-controls={`grid-${d.id}`} id={`ttab-${d.id}`} data-day={d.id}>
                   {d.label}
-                  <span class="meta">{d.date.replace("July ", "Jul ")}</span>
+                  <span class="meta">{d.date.replace("July", "Jul")}</span>
                 </button>
               ))
             }
@@ -119,7 +119,7 @@ const hours = (first: string, last: string) => {
 </Base>
 
 <script>
-  const KEY = "kettle-lake-plan";
+  const KEY = "eskmere-plan";
   const read = (): string[] => {
     try {
       return JSON.parse(localStorage.getItem(KEY) || "[]");

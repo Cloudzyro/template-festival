@@ -18,17 +18,17 @@ Light slop on the first build. Signs found and fixed:
 
 - Product: the website for a three-day music and arts festival on a Michigan lake, for people deciding to go and planning their weekend
 - Character: sunny, printed, a little homemade
-- World: a screen-printed festival poster on lake-house paper; wristbands, a folded timetable, stage colors
-- Moments: the poster in the hero, and the timetable where each stage's ink color fills the sets you saved
+- World: a screen-printed festival poster on lake-house paper; wristbands, a folded timetable, stage colours
+- Moments: the poster in the hero, and the timetable where each stage's ink colour fills the sets you saved
 - Signature: three stage inks (red, blue, yellow) used only to mean a stage, everywhere it appears
 
 ## Changes
 
 - Type: Bricolage Grotesque loaded with its width axis; poster names condensed at 75%, headings at 85%; headline widened to 13ch
-- Color: lake printed flat in stage blue; red and yellow keep the overprint where sun meets hill; chrome stays paper and ink, buttons ink
+- Colour: lake printed flat in stage blue; red and yellow keep the overprint where sun meets hill; chrome stays paper and ink, buttons ink
 - Layout: poster capped at 430px and its bill tightened so the whole first screen composes; tickets as horizontal stubs with a perforated price side instead of equal cards
 - Details: footer columns align to the top; buttons never wrap; the free tier's action reads "Book"
-- Motion: none beyond color changes and a short rise on the set dialog, off with reduced motion
+- Motion: none beyond colour changes and a short rise on the set dialog, off with reduced motion
 
 screenshot-2: Timetable, Saturday, with three sets saved to my plan
 screenshot-3: Tickets as ticket stubs

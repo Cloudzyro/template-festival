@@ -4,7 +4,7 @@ import sitemap from "@astrojs/sitemap";
 
 // Set SITE_URL (or edit the fallback) to your real address so the sitemap,
 // robots.txt and social previews use absolute links.
-const site = process.env.SITE_URL || "https://kettlelake.example.com";
+const site = process.env.SITE_URL || "https://eskmerefestival.example";
 
 export default defineConfig({
   site,
